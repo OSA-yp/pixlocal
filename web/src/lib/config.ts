@@ -6,9 +6,9 @@ export const siteConfig = {
   name: "PixLocal",
   contactEmail: "sergey.xdr@gmail.com",
   githubUrl: "https://github.com/OSA-yp/pixlocal",
-  /** ЮMoney fundraise — только для RU UI (кнопка «Поддержать»). */
+  /** ЮMoney fundraise widget — только для RU UI (кнопка «Поддержать»). */
   yoomoneyDonateUrl:
-    "https://yoomoney.ru/quickpay/confirm?billNumber=1LVUKV2CQ7H.261205",
+    "https://yoomoney.ru/quickpay/fundraise/widget?billNumber=1LVUKV2CQ7H.261205",
   /** Дата смыслового обновления контента — для sitemap lastmod, не «сейчас». */
   contentUpdated: "2026-10-20",
   indexNowKey: "7f3a9c2e4b18d056a91c4e8f02b7d3c5",
