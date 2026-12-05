@@ -18,8 +18,13 @@ declare global {
 declare const self: ServiceWorkerGlobalScope;
 
 const OFFLINE_FALLBACK = "/offline/";
-/** Same cache as NetworkFirst navigations so packed locale pages work offline. */
-const RUNTIME_CACHE = "pixlocal-runtime-v1";
+/**
+ * Same cache as NetworkFirst navigations so packed locale pages work offline.
+ * Bump the name when stale HTML must be dropped (slow .app + short timeout
+ * previously left users on month-old pages).
+ */
+const RUNTIME_CACHE = "pixlocal-runtime-v2";
+const LEGACY_RUNTIME_CACHES = ["pixlocal-runtime-v1"];
 
 const serwist = new Serwist({
   precacheEntries: self.__SW_MANIFEST,
@@ -66,11 +71,13 @@ const serwist = new Serwist({
       matcher: ({ request }) => request.mode === "navigate",
       handler: new NetworkFirst({
         cacheName: RUNTIME_CACHE,
-        networkTimeoutSeconds: 4,
+        // pixlocal.app via Cloudflare→GitHub often exceeds a few seconds;
+        // a short timeout served month-old HTML (banner, footer links).
+        networkTimeoutSeconds: 20,
         plugins: [
           new ExpirationPlugin({
             maxEntries: 64,
-            maxAgeSeconds: 60 * 60 * 24 * 30,
+            maxAgeSeconds: 60 * 60 * 24,
           }),
         ],
       }),
@@ -89,6 +96,14 @@ const serwist = new Serwist({
 });
 
 serwist.addEventListeners();
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    (async () => {
+      await Promise.all(LEGACY_RUNTIME_CACHES.map((name) => caches.delete(name)));
+    })(),
+  );
+});
 
 type PrecacheMessage = {
   type: "PRECACHE_URLS";
