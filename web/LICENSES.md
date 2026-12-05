@@ -1,46 +1,41 @@
-# Лицензии сторонних компонентов (PixLocal)
+# Third-party licenses (PixLocal)
 
-Обработка изображений и PDF выполняется **в браузере пользователя**. Сервис не загружает содержимое файлов на свой сервер для обработки.
+Image and PDF processing runs in the user’s browser. File contents are not uploaded to the server for processing.
 
-## Сжатие и конвертация JPG / PNG / WebP
+## JPG / PNG / WebP compression and conversion
 
-- **Технология:** встроенный [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) браузера (`canvas.toBlob`).
-- **Отдельной npm-библиотеки сжатия нет.**
-- **Легальность:** стандарт веб-платформы; использование законно.
+- **Technology:** browser [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) (`canvas.toBlob`)
+- No separate npm compression library
 
 ## HEIC / HEIF
 
-- **Пакет:** [`heic-to`](https://github.com/hoppergee/heic-to)
-- **Под капотом:** [libheif](https://github.com/strukturag/libheif) 1.22+ (декодирование HEIF, в т.ч. iOS 18 / HDR gain map)
-- **Лицензия libheif:** LGPL-3.0
-- **Легальность:** open-source декодер; распространённая практика для онлайн-конвертеров. Это не «взлом» формата Apple, а свободная реализация чтения контейнера HEIF. При распространении бинарников/WASM соблюдайте условия LGPL (сохранение уведомлений о лицензии, возможность получить соответствующий код библиотеки — у upstream-проекта).
+- **Package:** [`heic-to`](https://github.com/hoppergee/heic-to)
+- **Underlying library:** [libheif](https://github.com/strukturag/libheif) 1.22+ (HEIF decode, including iOS 18 / HDR gain map)
+- **libheif license:** LGPL-3.0
+- When distributing binaries/WASM, keep license notices and provide access to the corresponding library source (upstream project)
 
 ## ZIP
 
-- **Пакет:** [`jszip`](https://github.com/Stuk/jszip)
-- **Лицензия:** MIT — свободно для коммерческого использования.
+- **Package:** [`jszip`](https://github.com/Stuk/jszip)
+- **License:** MIT
 
-## PDF (структура, merge/split, метаданные, JPG↔PDF)
+## PDF (structure, merge/split, metadata, JPG↔PDF)
 
-- **Пакет:** [`pdf-lib`](https://pdf-lib.js.org/)
-- **Лицензия:** MIT
+- **Package:** [`pdf-lib`](https://pdf-lib.js.org/)
+- **License:** MIT
 
-## PDF (рендер страниц, сжатие через растрирование, превью)
+## PDF (page render, raster compression, preview)
 
-- **Пакет:** [`pdfjs-dist`](https://github.com/mozilla/pdf.js) (Mozilla PDF.js)
-- **Лицензия:** Apache-2.0
-- **Worker:** `public/pdf.worker.min.mjs` копируется из пакета при сборке
+- **Package:** [`pdfjs-dist`](https://github.com/mozilla/pdf.js) (Mozilla PDF.js)
+- **License:** Apache-2.0
+- **Worker:** `public/pdf.worker.min.mjs` is copied from the package at build time
 
-## PDF (пароль: protect / unlock)
+## PDF (password: protect / unlock)
 
-- **Пакеты:** [`@pdfsmaller/pdf-encrypt`](https://www.npmjs.com/package/@pdfsmaller/pdf-encrypt), [`@pdfsmaller/pdf-decrypt`](https://www.npmjs.com/package/@pdfsmaller/pdf-decrypt)
-- **Лицензия:** MIT
-- **Алгоритмы:** AES-256 / RC4 по спецификации PDF; не обход защиты без пароля пользователя
+- **Packages:** [`@pdfsmaller/pdf-encrypt`](https://www.npmjs.com/package/@pdfsmaller/pdf-encrypt), [`@pdfsmaller/pdf-decrypt`](https://www.npmjs.com/package/@pdfsmaller/pdf-decrypt)
+- **License:** MIT
+- **Algorithms:** AES-256 / RC4 per the PDF specification
 
-## UI / фреймворк
+## UI / framework
 
-- Next.js, React — лицензии MIT.
-
-## Вывод
-
-Коммерческий сайт-утилита с клиентской обработкой и этими зависимостями **легален**. Пользовательские фото и PDF обрабатываются локально; ответственность за загружаемый контент лежит на пользователе (см. условия использования).
+- Next.js, React — MIT

@@ -23,6 +23,7 @@
     "title": "联系我们",
     "description": "联系 PixLocal 团队。",
     "h1": "联系我们",
-    "intro": "服务相关问题请写信至："
+    "intro": "服务相关问题请写信至：",
+    "github": "GitHub — 源码与许可"
   }
 }
