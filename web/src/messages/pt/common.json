@@ -14,10 +14,7 @@
     "privacy": "Privacidade",
     "terms": "Termos",
     "contacts": "Contato",
-    "sitemap": "Mapa do site",
     "copyright": "Ferramenta para arquivos pessoais.",
-    "github": "GitHub",
-    "licenses": "Licenças",
     "maker": "Feito por um desenvolvedor indie que valoriza a privacidade."
   },
   "trust": {
@@ -292,10 +289,6 @@
     "pdf": "PDF",
     "localNote": "Local no navegador. Sem envio ao servidor."
   },
-  "privacyDetails": {
-    "title": "Como funciona",
-    "body": "A foto fica na memória do navegador e não é enviada ao nosso servidor durante a compressão. Abrir o site ainda descarrega a página como habitual. Para estatísticas de visitas podemos usar o Google Analytics: página, tipo de dispositivo, cliques — sem nomes de ficheiros nem pixels. O idioma pode ser lembrado no navegador. Cookies de analytics são do Google; pode limitá-los nas definições do navegador. Também pode tocar em Offline no cabeçalho para guardar as páginas deste idioma e os motores; seus arquivos não são enviados."
-  },
   "pdfTool": {
     "processError": "Could not process the PDF",
     "pdfEncrypted": "This PDF is password-protected. Use Unlock PDF first.",
@@ -381,10 +374,6 @@
         "text": "Não guardamos PDF num servidor nem na nuvem. Abrir, processar, descarregar."
       }
     ]
-  },
-  "privacyDetailsPdf": {
-    "title": "Como funciona",
-    "body": "O seu PDF fica na memória do navegador e não é enviado ao nosso servidor durante o processamento. Abrir o site continua a descarregar a página como habitual. Para estatísticas de visitas podemos usar o Google Analytics: página, tipo de dispositivo, cliques — sem nomes de ficheiros nem conteúdo do documento. O idioma pode ser lembrado no navegador. Cookies de analytics são do Google; pode limitá-los nas definições do navegador. Também pode tocar em Offline no cabeçalho para guardar as páginas deste idioma e os motores; seus arquivos não são enviados."
   },
   "offline": {
     "navLabel": "Offline",

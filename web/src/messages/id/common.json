@@ -14,10 +14,7 @@
     "privacy": "Privasi",
     "terms": "Ketentuan",
     "contacts": "Kontak",
-    "sitemap": "Peta situs",
     "copyright": "Alat untuk file pribadi.",
-    "github": "GitHub",
-    "licenses": "Lisensi",
     "maker": "Dibuat oleh pengembang indie yang menghargai privasi."
   },
   "trust": {
@@ -292,10 +289,6 @@
     "pdf": "PDF",
     "localNote": "Lokal di browser. Tanpa unggah ke server."
   },
-  "privacyDetails": {
-    "title": "Cara kerjanya",
-    "body": "Foto tetap di memori browser dan tidak dikirim ke server kami saat kompresi. Membuka situs tetap mengunduh halaman seperti biasa. Untuk statistik kunjungan kami dapat memakai Google Analytics: halaman, jenis perangkat, klik tombol — tanpa nama file atau piksel. Pilihan bahasa dapat diingat di browser. Cookie analitik milik Google; Anda dapat membatasinya di pengaturan browser. Anda juga bisa menekan Offline di header untuk menyimpan halaman bahasa ini dan mesinnya; file Anda tetap tidak diunggah."
-  },
   "pdfTool": {
     "processError": "Could not process the PDF",
     "pdfEncrypted": "This PDF is password-protected. Use Unlock PDF first.",
@@ -381,10 +374,6 @@
         "text": "Kami tidak menyimpan PDF di server atau cloud. Buka, proses, unduh."
       }
     ]
-  },
-  "privacyDetailsPdf": {
-    "title": "Cara kerjanya",
-    "body": "PDF Anda tetap di memori browser dan tidak dikirim ke server kami selama pemrosesan. Membuka situs tetap mengunduh halaman seperti biasa. Untuk statistik kunjungan kami dapat memakai Google Analytics: halaman, jenis perangkat, klik — tanpa nama file atau isi dokumen. Pilihan bahasa dapat diingat di browser. Cookie analitik milik Google; Anda dapat membatasinya di pengaturan browser. Anda juga bisa menekan Offline di header untuk menyimpan halaman bahasa ini dan mesinnya; file Anda tetap tidak diunggah."
   },
   "offline": {
     "navLabel": "Offline",

@@ -1,7 +1,6 @@
 "use client";
 
 import { LocalFlowDiagram, type TrustVariant } from "@/components/LocalFlowDiagram";
-import { PrivacyDetails } from "@/components/PrivacyDetails";
 import { TrustItemIcon } from "@/components/TrustIcons";
 import { useTranslations } from "next-intl";
 
@@ -44,9 +43,6 @@ export function TrustStrip({ variant = "image" }: { variant?: TrustVariant }) {
           </li>
         ))}
       </ul>
-      <div className="px-0 sm:px-0">
-        <PrivacyDetails variant={variant} className="mt-4 w-full max-w-none" />
-      </div>
     </section>
   );
 }

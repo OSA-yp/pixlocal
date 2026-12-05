@@ -14,10 +14,7 @@
     "privacy": "隐私",
     "terms": "条款",
     "contacts": "联系我们",
-    "sitemap": "网站地图",
     "copyright": "个人文件工具。",
-    "github": "GitHub",
-    "licenses": "许可证",
     "maker": "由重视隐私的独立开发者打造。"
   },
   "trust": {
@@ -292,10 +289,6 @@
     "pdf": "PDF",
     "localNote": "在浏览器本地处理。不上传到服务器。"
   },
-  "privacyDetails": {
-    "title": "工作原理",
-    "body": "照片留在浏览器内存中，压缩时不会发到我们的服务器。打开网站仍会照常下载页面。访问统计可能使用 Google Analytics：页面、设备类型、按钮点击——不含文件名与像素。语言偏好可能记在浏览器中。分析 Cookie 属于 Google，可在浏览器设置中限制。 也可点击页眉中的「离线」，将当前语言的工具页和引擎缓存到设备；您的文件仍不会上传。"
-  },
   "pdfTool": {
     "processError": "Could not process the PDF",
     "pdfEncrypted": "This PDF is password-protected. Use Unlock PDF first.",
@@ -381,10 +374,6 @@
         "text": "我们不在服务器或云端保存 PDF。打开 — 处理 — 下载。"
       }
     ]
-  },
-  "privacyDetailsPdf": {
-    "title": "如何运作",
-    "body": "您的 PDF 留在浏览器内存中，处理时不会发到我们的服务器。打开网站仍会照常下载页面。访问统计可使用 Google Analytics：页面、设备类型、按钮点击 — 不含文件名或文档内容。语言选择可记在浏览器中。分析 Cookie 属于 Google；可在浏览器设置中限制。 也可点击页眉中的「离线」，将当前语言的工具页和引擎缓存到设备；您的文件仍不会上传。"
   },
   "offline": {
     "navLabel": "离线",

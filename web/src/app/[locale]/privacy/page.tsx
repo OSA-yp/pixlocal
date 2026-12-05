@@ -1,4 +1,3 @@
-import { PrivacyDetails } from "@/components/PrivacyDetails";
 import { isLocale, type Locale } from "@/i18n/config";
 import { buildPageMetadata } from "@/lib/metadata";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -33,7 +32,6 @@ export default async function PrivacyPage({ params }: Props) {
           <p key={p.slice(0, 32)}>{p}</p>
         ))}
       </div>
-      <PrivacyDetails className="mt-8 max-w-none" />
     </article>
   );
 }

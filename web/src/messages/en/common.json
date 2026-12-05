@@ -14,9 +14,6 @@
     "privacy": "Privacy",
     "terms": "Terms",
     "contacts": "Contact",
-    "sitemap": "Sitemap",
-    "github": "GitHub",
-    "licenses": "Licenses",
     "maker": "Built by an indie developer who values privacy.",
     "copyright": "A tool for personal files."
   },
@@ -48,10 +45,6 @@
         "text": "We do not save images on a server or in the cloud. Open, process, download."
       }
     ]
-  },
-  "privacyDetails": {
-    "title": "How it works",
-    "body": "Your photo stays in browser memory and is not sent to our server during compression. Opening the site still downloads the page as usual. For visit stats we may use Google Analytics: page, device type, button clicks — not file names or pixels. Language choice may be remembered in the browser. Analytics cookies are Google’s; you can limit them in browser settings. You can also press Offline in the header to cache this language’s tool pages and engines on your device; your files are still not uploaded."
   },
   "faqTitle": "FAQ",
   "toolLinksTitle": "Other tools",
@@ -382,10 +375,6 @@
         "text": "We do not save PDFs on a server or in the cloud. Open, process, download."
       }
     ]
-  },
-  "privacyDetailsPdf": {
-    "title": "How it works",
-    "body": "Your PDF stays in browser memory and is not sent to our server during processing. Opening the site still downloads the page as usual. For visit stats we may use Google Analytics: page, device type, button clicks — not file names or document contents. Language choice may be remembered in the browser. Analytics cookies are Google’s; you can limit them in browser settings. You can also press Offline in the header to cache this language’s tool pages and engines on your device; your files are still not uploaded."
   },
   "offline": {
     "navLabel": "Offline",

@@ -14,10 +14,7 @@
     "privacy": "Confidentialité",
     "terms": "Conditions",
     "contacts": "Contact",
-    "sitemap": "Plan du site",
     "copyright": "Outil pour fichiers personnels.",
-    "github": "GitHub",
-    "licenses": "Licences",
     "maker": "Créé par un développeur indie qui valorise la vie privée."
   },
   "trust": {
@@ -292,10 +289,6 @@
     "pdf": "PDF",
     "localNote": "Local dans le navigateur. Sans envoi au serveur."
   },
-  "privacyDetails": {
-    "title": "Comment ça marche",
-    "body": "La photo reste en mémoire du navigateur et n’est pas envoyée à notre serveur pendant la compression. Ouvrir le site télécharge la page comme d’habitude. Pour les stats de visite, nous pouvons utiliser Google Analytics : page, type d’appareil, clics — sans noms de fichiers ni pixels. Le choix de langue peut être mémorisé dans le navigateur. Les cookies d’analytique sont ceux de Google ; vous pouvez les limiter dans les réglages du navigateur. Vous pouvez aussi appuyer sur Hors ligne dans l’en-tête pour enregistrer les pages de cette langue et les moteurs ; vos fichiers ne sont pas envoyés."
-  },
   "pdfTool": {
     "processError": "Could not process the PDF",
     "pdfEncrypted": "This PDF is password-protected. Use Unlock PDF first.",
@@ -381,10 +374,6 @@
         "text": "Nous ne sauvegardons pas les PDF sur un serveur ni dans le cloud. Ouvrir, traiter, télécharger."
       }
     ]
-  },
-  "privacyDetailsPdf": {
-    "title": "Comment ça marche",
-    "body": "Votre PDF reste en mémoire du navigateur et n’est pas envoyé à notre serveur pendant le traitement. Ouvrir le site télécharge la page comme d’habitude. Pour les stats de visite, nous pouvons utiliser Google Analytics : page, type d’appareil, clics — sans noms de fichiers ni contenu du document. Le choix de langue peut être mémorisé. Les cookies d’analytique sont ceux de Google ; vous pouvez les limiter dans les réglages du navigateur. Vous pouvez aussi appuyer sur Hors ligne dans l’en-tête pour enregistrer les pages de cette langue et les moteurs ; vos fichiers ne sont pas envoyés."
   },
   "offline": {
     "navLabel": "Hors ligne",

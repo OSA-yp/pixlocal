@@ -14,10 +14,7 @@
     "privacy": "Privacidad",
     "terms": "Términos",
     "contacts": "Contacto",
-    "sitemap": "Mapa del sitio",
     "copyright": "Herramienta para archivos personales.",
-    "github": "GitHub",
-    "licenses": "Licencias",
     "maker": "Hecho por un desarrollador indie que valora la privacidad."
   },
   "trust": {
@@ -292,10 +289,6 @@
     "pdf": "PDF",
     "localNote": "Local en el navegador. Sin subir al servidor."
   },
-  "privacyDetails": {
-    "title": "Cómo funciona",
-    "body": "La foto permanece en la memoria del navegador y no se envía a nuestro servidor al comprimir. Al abrir el sitio se descarga la página como siempre. Para estadísticas de visitas podemos usar Google Analytics: página, tipo de dispositivo, clics en botones — sin nombres de archivo ni píxeles. El idioma puede recordarse en el navegador. Las cookies de analytics son de Google; puedes limitarlas en la configuración del navegador. También puedes pulsar Offline en la cabecera para guardar las páginas de este idioma y los motores en el dispositivo; tus archivos no se suben."
-  },
   "pdfTool": {
     "processError": "Could not process the PDF",
     "pdfEncrypted": "This PDF is password-protected. Use Unlock PDF first.",
@@ -381,10 +374,6 @@
         "text": "No guardamos PDF en un servidor ni en la nube. Abrir, procesar, descargar."
       }
     ]
-  },
-  "privacyDetailsPdf": {
-    "title": "Cómo funciona",
-    "body": "Su PDF permanece en la memoria del navegador y no se envía a nuestro servidor durante el procesamiento. Abrir el sitio sigue descargando la página como de costumbre. Para estadísticas de visitas podemos usar Google Analytics: página, tipo de dispositivo, clics — sin nombres de archivo ni contenido del documento. El idioma puede recordarse en el navegador. Las cookies de análisis son de Google; puede limitarlas en la configuración del navegador. También puedes pulsar Offline en la cabecera para guardar las páginas de este idioma y los motores en el dispositivo; tus archivos no se suben."
   },
   "offline": {
     "navLabel": "Sin conexión",
