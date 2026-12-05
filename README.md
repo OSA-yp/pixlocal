@@ -1,5 +1,24 @@
 # PixLocal
 
+<p align="center">
+  <a href="https://pixlocal.app/privacy/">
+    <img src="https://img.shields.io/badge/Privacy-First-brightgreen?style=for-the-badge&logo=shield" alt="Privacy First">
+  </a>
+  <a href="https://github.com/OSA-yp/pixlocal">
+    <img src="https://img.shields.io/badge/Architecture-100%25_Client--Side-blue?style=for-the-badge&logo=webassembly" alt="100% Client-Side">
+  </a>
+  <a href="https://pixlocal.app/">
+    <img src="https://img.shields.io/badge/PWA-Offline_Ready-orange?style=for-the-badge&logo=pwa" alt="PWA Offline Ready">
+  </a>
+  <a href="https://github.com/OSA-yp/pixlocal/blob/main/web/LICENSES.md">
+    <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License">
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js" alt="Next.js 15">
+  <img src="https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript" alt="TypeScript">
+  <img src="https://img.shields.io/badge/No-Backend-red?style=flat-square&logo=serverless" alt="No Backend">
+</p>
+
 Private, on-device tools for images and PDFs. Processing runs in your browser — file contents are not uploaded to a server.
 
 Live sites: [pixlocal.app](https://pixlocal.app) · [pixlocal.ru](https://pixlocal.ru)
