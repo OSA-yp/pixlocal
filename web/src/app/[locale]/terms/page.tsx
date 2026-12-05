@@ -1,4 +1,5 @@
-import { isLocale } from "@/i18n/config";
+import { SupportDonate } from "@/components/SupportDonate";
+import { isLocale, type Locale } from "@/i18n/config";
 import { buildPageMetadata } from "@/lib/metadata";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -15,6 +16,7 @@ export default async function TermsPage({ params }: Props) {
   const { locale: raw } = await params;
   if (!isLocale(raw)) notFound();
   setRequestLocale(raw);
+  const locale = raw as Locale;
   const t = await getTranslations("legal");
   const body = t.raw("terms.body") as string[];
 
@@ -31,6 +33,7 @@ export default async function TermsPage({ params }: Props) {
           <p key={p.slice(0, 32)}>{p}</p>
         ))}
       </div>
+      <SupportDonate locale={locale} variant="block" />
     </article>
   );
 }

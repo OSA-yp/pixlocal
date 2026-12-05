@@ -1,3 +1,4 @@
+import { SupportDonate } from "@/components/SupportDonate";
 import { isLocale, type Locale } from "@/i18n/config";
 import { buildPageMetadata } from "@/lib/metadata";
 import { siteConfig } from "@/lib/config";
@@ -39,6 +40,7 @@ export default async function ContactsPage({ params }: Props) {
           </a>
         </p>
       </div>
+      <SupportDonate locale={locale} variant="block" />
     </article>
   );
 }

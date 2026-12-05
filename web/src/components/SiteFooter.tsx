@@ -1,5 +1,6 @@
 "use client";
 
+import { SupportDonate } from "@/components/SupportDonate";
 import { brandName, type Locale } from "@/i18n/config";
 import { pagePath } from "@/i18n/paths";
 import { useLocale, useTranslations } from "next-intl";
@@ -50,6 +51,7 @@ export function SiteFooter() {
         © {new Date().getFullYear()} {brand}. {t("footer.copyright")}
       </p>
       <p className="mt-2 text-xs opacity-70">{t("footer.maker")}</p>
+      <SupportDonate locale={locale} variant="inline" />
     </footer>
   );
 }
