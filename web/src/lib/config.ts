@@ -22,6 +22,8 @@ export const analyticsConfig = {
   ga4Id: process.env.NEXT_PUBLIC_GA4_ID ?? "",
   /** pixlocal.ru — отдельный поток GA4. */
   ga4IdRu: process.env.NEXT_PUBLIC_GA4_ID_RU ?? "",
+  /** Яндекс.Метрика — только pixlocal.ru (hostname-gate в Analytics). */
+  ymId: process.env.NEXT_PUBLIC_YM_ID ?? "",
   yandexVerification:
     process.env.NEXT_PUBLIC_YANDEX_VERIFICATION || "75ecea8009b278fe",
   googleVerification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ?? "",

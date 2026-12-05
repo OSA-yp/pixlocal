@@ -51,6 +51,7 @@ Optional public env vars (also as GitHub Actions Variables):
 
 - `NEXT_PUBLIC_GA4_ID` — GA4 for pixlocal.app
 - `NEXT_PUBLIC_GA4_ID_RU` — GA4 for pixlocal.ru
+- `NEXT_PUBLIC_YM_ID` — Yandex Metrika counter (loaded only on pixlocal.ru)
 - `NEXT_PUBLIC_SITE_URL` / `NEXT_PUBLIC_SITE_URL_RU` — canonical hosts
 - verification tokens for Search Console / Webmaster (if not set via DNS)
 

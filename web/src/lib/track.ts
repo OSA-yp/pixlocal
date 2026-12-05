@@ -8,7 +8,7 @@ export const TRACK_GOALS = {
 
 export type TrackParams = Record<string, string | number | boolean | undefined>;
 
-/** События GA4. Не передавать имена файлов и содержимое. */
+/** События GA4 / Метрика. Не передавать имена файлов и содержимое. */
 export function track(name: string, params: TrackParams = {}) {
   if (typeof window === "undefined") return;
 
@@ -17,9 +17,13 @@ export function track(name: string, params: TrackParams = {}) {
     if (value !== undefined) payload[key] = value;
   }
 
-  const { ga4Id, ga4IdRu } = analyticsConfig;
+  const { ga4Id, ga4IdRu, ymId } = analyticsConfig;
 
   if ((ga4Id || ga4IdRu) && typeof window.gtag === "function") {
     window.gtag("event", name, payload);
+  }
+
+  if (ymId && typeof window.ym === "function") {
+    window.ym(Number(ymId), "reachGoal", name, payload);
   }
 }

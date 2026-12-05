@@ -30,7 +30,9 @@ const serwist = new Serwist({
     {
       matcher: ({ url }) =>
         url.hostname === "www.googletagmanager.com" ||
-        url.hostname === "www.google-analytics.com",
+        url.hostname === "www.google-analytics.com" ||
+        url.hostname === "mc.yandex.ru" ||
+        url.hostname === "mc.yandex.com",
       handler: new NetworkOnly(),
     },
     {
