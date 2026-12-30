@@ -244,20 +244,20 @@
     "title": "在线压缩 PNG，无需上传服务器",
     "description": "免费在浏览器本地压缩 PNG — 文件不进云端。",
     "h1": "在线压缩 PNG",
-    "lead": "减小 PNG 体积：转为 WebP/JPG，或保留 PNG 并缩放。",
+    "lead": "在本地压缩 PNG：格式和透明背景都会保留。",
     "body": [
-      "浏览器 PNG 编码器做不到 pngquant 或 oxipng 那种重度无损。若不需要透明，WebP 或 JPG 瘦身更明显。",
-      "带文字截图可先试 WebP：常比 PNG 更轻，也比硬压 JPEG 更易读。带 alpha 的 Logo 请检查边缘。",
-      "本机批量 PNG → ZIP，无需注册。若几乎没变化 — 换输出格式，而不是只拧 PNG 滑块。"
+      "浏览器 PNG 编码器做不到 pngquant 或 oxipng 那种重度无损。结果仍是 PNG，透明通道保留。",
+      "更小体积请用单独的 PNG → WebP 和 PNG → JPG 转换。JPG 会把透明区域变成白色。",
+      "本机批量 PNG → ZIP，无需注册。若几乎没变化 — 降低最大边长，或打开格式转换。"
     ],
     "faq": [
       {
         "q": "为什么 PNG 几乎没变小？",
-        "a": "无损 PNG 有上限。把输出格式改为 WebP 或 JPG。"
+        "a": "无损 PNG 有上限。要更小体积，请用 PNG → WebP 或 PNG → JPG。"
       },
       {
         "q": "既要透明又要小体积？",
-        "a": "优先 WebP。JPG 会用浅色填充毁掉透明。"
+        "a": "保留 PNG：压缩会留下 alpha。WebP 也支持透明。JPG 会把透明换成白色背景。"
       },
       {
         "q": "能替代 TinyPNG 吗？",

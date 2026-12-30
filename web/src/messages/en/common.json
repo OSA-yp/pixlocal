@@ -185,6 +185,7 @@
     "localOnlyDesktop": "or click to choose files. Processing runs on this device — photo contents are not sent to a server.",
     "quality": "Quality: {percent}%",
     "outputFormat": "Output format",
+    "outputAsFile": "Same as file",
     "maxSide": "Max side (px), 0 = no limit",
     "targetKb": "Size target (KB), 0 = off",
     "recalc": "Recalculate with new settings",

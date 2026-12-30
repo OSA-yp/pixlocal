@@ -42,6 +42,7 @@ export default async function HomePage({ params }: Props) {
           defaultQuality: 0.72,
           defaultMaxSide: 2560,
           lockOutput: false,
+          keepSourceFormat: true,
           title: tc("presetTitles.home"),
           subtitle: tc("presetTitles.homeSubtitle"),
         }}

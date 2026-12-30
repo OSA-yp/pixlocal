@@ -184,6 +184,7 @@
     "localOnlyDesktop": "atau klik untuk memilih file. Pemrosesan berjalan di perangkat ini — tidak ada yang dikirim ke server atau cloud.",
     "quality": "Kualitas: {percent}%",
     "outputFormat": "Format keluaran",
+    "outputAsFile": "Sama seperti file",
     "maxSide": "Sisi maks. (px), 0 = tanpa batas",
     "targetKb": "Target ukuran (KB), 0 = mati",
     "recalc": "Hitung ulang dengan pengaturan baru",

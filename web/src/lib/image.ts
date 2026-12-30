@@ -95,6 +95,19 @@ export function isHeicFile(file: File) {
   );
 }
 
+/** Compress home: keep PNG/JPEG/WebP; HEIC and unknown types go to JPEG. */
+export function outputFormatForFile(file: File): OutputFormat {
+  const type = (file.type || "").toLowerCase();
+  const name = file.name.toLowerCase();
+  if (isHeicFile(file)) return "image/jpeg";
+  if (type === "image/png" || name.endsWith(".png")) return "image/png";
+  if (type === "image/webp" || name.endsWith(".webp")) return "image/webp";
+  if (type === "image/jpeg" || type === "image/jpg" || /\.jpe?g$/.test(name)) {
+    return "image/jpeg";
+  }
+  return "image/jpeg";
+}
+
 /** Stable codes mapped to `common.tool.*` in the UI (never localized here). */
 export const PROCESS_ERROR = {
   heicDecode: "heicDecode",
@@ -177,11 +190,29 @@ function drawToCanvas(
   return canvas;
 }
 
+const jpegFlattened = new WeakSet<HTMLCanvasElement>();
+
+/** JPEG has no alpha; HTML serializes transparent pixels onto black unless flattened. */
+function flattenJpegOntoWhite(canvas: HTMLCanvasElement) {
+  if (jpegFlattened.has(canvas)) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) throw new Error(PROCESS_ERROR.canvasUnavailable);
+  const prev = ctx.globalCompositeOperation;
+  ctx.globalCompositeOperation = "destination-over";
+  ctx.fillStyle = "#ffffff";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.globalCompositeOperation = prev;
+  jpegFlattened.add(canvas);
+}
+
 function canvasToBlob(
   canvas: HTMLCanvasElement,
   type: OutputFormat,
   quality: number,
 ): Promise<Blob> {
+  if (type === "image/jpeg") {
+    flattenJpegOntoWhite(canvas);
+  }
   return new Promise((resolve, reject) => {
     canvas.toBlob(
       (blob) =>

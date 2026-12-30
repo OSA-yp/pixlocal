@@ -6,6 +6,7 @@ import {
   formatBytes,
   isProcessErrorCode,
   needsReencode,
+  outputFormatForFile,
   processImageFile,
   savingsPercent,
   type OutputFormat,
@@ -29,6 +30,8 @@ export type ToolPreset = {
   accept: string;
   defaultOutput: OutputFormat;
   lockOutput?: boolean;
+  /** Home compress: keep each file's own format unless the user picks another. */
+  keepSourceFormat?: boolean;
   defaultQuality?: number;
   defaultMaxSide?: number;
   defaultTargetKb?: number;
@@ -74,12 +77,23 @@ export function ImageTool({ preset, toolId }: Props) {
   const [quality, setQuality] = useState(preset.defaultQuality ?? 0.8);
   const [maxSide, setMaxSide] = useState(preset.defaultMaxSide ?? 0);
   const [targetKb, setTargetKb] = useState(preset.defaultTargetKb ?? 0);
-  const [outputType, setOutputType] = useState<OutputFormat>(preset.defaultOutput);
+  const [outputType, setOutputType] = useState<OutputFormat | "source">(
+    preset.keepSourceFormat ? "source" : preset.defaultOutput,
+  );
   const [stripMetadata, setStripMetadata] = useState(true);
   const [shareOk, setShareOk] = useState(false);
   const scrollAfterSelect = useRef(false);
 
-  const effectiveOutput = preset.lockOutput ? preset.defaultOutput : outputType;
+  const resolveOutput = useCallback(
+    (file?: File): OutputFormat => {
+      if (preset.lockOutput) return preset.defaultOutput;
+      if (outputType === "source") {
+        return file ? outputFormatForFile(file) : preset.defaultOutput;
+      }
+      return outputType;
+    },
+    [outputType, preset.defaultOutput, preset.lockOutput],
+  );
 
   /**
    * Lock only when metadata cannot be kept for the current selection/settings
@@ -96,15 +110,16 @@ export function ImageTool({ preset, toolId }: Props) {
       quality,
       maxWidthOrHeight: maxSide > 0 ? maxSide : undefined,
       targetBytes: targetKb > 0 ? targetKb * 1024 : undefined,
-      outputType: effectiveOutput,
     };
-    return files.every((f) => needsReencode(f, opts));
+    return files.every((f) =>
+      needsReencode(f, { ...opts, outputType: resolveOutput(f) }),
+    );
   }, [
     preset.mode,
     maxSide,
     targetKb,
     quality,
-    effectiveOutput,
+    resolveOutput,
     items,
   ]);
 
@@ -147,21 +162,20 @@ export function ImageTool({ preset, toolId }: Props) {
         if (source === "select") {
           setMetaSummaries(await inspectImageMetas(list));
         }
-        const out = preset.lockOutput ? preset.defaultOutput : outputType;
         const optsBase = {
           mode: preset.mode,
           quality,
           maxWidthOrHeight: maxSide > 0 ? maxSide : undefined,
           targetBytes: targetKb > 0 ? targetKb * 1024 : undefined,
-          outputType: out,
         };
         const next: ProcessedFile[] = [];
         for (const file of list) {
           // Per file: forced re-encode still strips in processImageFile;
           // respect the checkbox when pass-through is possible.
-          const must = needsReencode(file, optsBase);
+          const fileOpts = { ...optsBase, outputType: resolveOutput(file) };
+          const must = needsReencode(file, fileOpts);
           const processed = await processImageFile(file, {
-            ...optsBase,
+            ...fileOpts,
             stripMetadata: must || stripMetadata,
           });
           next.push(processed);
@@ -185,7 +199,7 @@ export function ImageTool({ preset, toolId }: Props) {
     },
     [
       maxSide,
-      outputType,
+      resolveOutput,
       preset,
       quality,
       targetKb,
@@ -365,9 +379,14 @@ export function ImageTool({ preset, toolId }: Props) {
                 {t("outputFormat")}
                 <select
                   value={outputType}
-                  onChange={(e) => setOutputType(e.target.value as OutputFormat)}
+                  onChange={(e) =>
+                    setOutputType(e.target.value as OutputFormat | "source")
+                  }
                   className="mt-2 w-full rounded-xl border border-[var(--line)] bg-white/80 px-3 py-2 text-[var(--ink)]"
                 >
+                  {preset.keepSourceFormat ? (
+                    <option value="source">{t("outputAsFile")}</option>
+                  ) : null}
                   <option value="image/jpeg">JPG</option>
                   <option value="image/webp">WebP</option>
                   <option value="image/png">PNG</option>

@@ -244,20 +244,20 @@
     "title": "Comprimir PNG online sem upload para o servidor",
     "description": "Comprima PNG localmente no navegador de graça — o arquivo não vai para a nuvem.",
     "h1": "Comprimir PNG online",
-    "lead": "Reduza o peso do PNG: recodifique para WebP/JPG ou mantenha PNG com resize.",
+    "lead": "Comprima PNG localmente: o formato e o fundo transparente permanecem.",
     "body": [
-      "O encoder PNG do navegador não faz heavy lossless como pngquant ou oxipng. Se não precisa de transparência, WebP ou JPG emagrece bem mais.",
-      "Para capturas com texto, tente WebP primeiro: muitas vezes mais leve que PNG e mais legível que JPEG duro. Confira a borda alfa de logos.",
-      "Lote PNG → ZIP no dispositivo, sem cadastro. Se o arquivo quase não mudou — mude o formato de saída, não o controle PNG."
+      "O encoder PNG do navegador não faz heavy lossless como pngquant ou oxipng. O resultado continua PNG e a transparência é mantida.",
+      "Arquivos menores vêm dos conversores PNG → WebP e PNG → JPG. O JPG deixa as áreas transparentes brancas.",
+      "Lote PNG → ZIP no dispositivo, sem cadastro. Se o arquivo quase não mudou, reduza o lado máximo ou abra um conversor de formato."
     ],
     "faq": [
       {
         "q": "Por que o PNG quase não comprimiu?",
-        "a": "PNG sem perdas tem teto. Mude o formato de saída para WebP ou JPG."
+        "a": "PNG sem perdas tem teto. Para um arquivo menor, use PNG → WebP ou PNG → JPG."
       },
       {
         "q": "Preciso de transparência e pouco peso?",
-        "a": "Mire em WebP. JPG mata a transparência com preenchimento claro."
+        "a": "Mantenha PNG: a compressão preserva o alfa. WebP também suporta transparência. JPG a substitui por fundo branco."
       },
       {
         "q": "Substitui o TinyPNG?",

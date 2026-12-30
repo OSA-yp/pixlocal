@@ -467,7 +467,8 @@ const imagePresets: Record<ImageToolId, ToolPresetBase> = {
   "szhat-png": {
     mode: "compress",
     accept: "image/png,.png",
-    defaultOutput: "image/webp",
+    defaultOutput: "image/png",
+    lockOutput: true,
     defaultQuality: 0.8,
   },
   "szhat-jpg": {

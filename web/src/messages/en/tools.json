@@ -244,20 +244,20 @@
     "title": "Compress PNG online with no server upload",
     "description": "Compress PNG locally in the browser for free — the file never goes to the cloud.",
     "h1": "Compress PNG online",
-    "lead": "Shrink PNG size: re-encode to WebP/JPG or keep PNG with a resize.",
+    "lead": "Compress PNG locally: the format and transparent background stay.",
     "body": [
-      "A browser PNG encoder doesn’t do heavy lossless like pngquant or oxipng. If you don’t need transparency, WebP or JPG shrinks far more.",
-      "For text screenshots try WebP first: often lighter than PNG and more readable than harsh JPEG. Check logo alpha edges.",
-      "Batch PNG → ZIP on the device, no sign-up. If the file barely changed — switch output format instead of twisting the PNG slider."
+      "A browser PNG encoder doesn’t do heavy lossless like pngquant or oxipng. The result stays PNG, and transparency is kept.",
+      "Smaller files come from the PNG → WebP and PNG → JPG converters. JPG turns transparent areas white.",
+      "Batch PNG → ZIP on the device, no sign-up. If the file barely changed, lower max side or open a format converter."
     ],
     "faq": [
       {
         "q": "Why did the PNG barely shrink?",
-        "a": "Lossless PNG is limited. Switch the output format to WebP or JPG."
+        "a": "Lossless PNG is limited. For a smaller file, use PNG → WebP or PNG → JPG."
       },
       {
         "q": "Need transparency and small size?",
-        "a": "Aim for WebP. JPG kills transparency with a light fill."
+        "a": "Keep PNG: compression preserves alpha. WebP also supports transparency. JPG replaces it with a white background."
       },
       {
         "q": "Is this a TinyPNG replacement?",

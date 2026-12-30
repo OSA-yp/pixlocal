@@ -244,20 +244,20 @@
     "title": "Kompres PNG online tanpa unggah ke server",
     "description": "Kompres PNG secara lokal di browser gratis — file tidak masuk cloud.",
     "h1": "Kompres PNG online",
-    "lead": "Perkecil ukuran PNG: kode ulang ke WebP/JPG atau tetap PNG dengan resize.",
+    "lead": "Kompres PNG secara lokal: format dan latar transparan tetap ada.",
     "body": [
-      "Encoder PNG browser tidak melakukan heavy lossless seperti pngquant atau oxipng. Jika tidak butuh transparansi, WebP atau JPG jauh lebih mengecil.",
-      "Untuk tangkapan dengan teks, coba WebP dulu: sering lebih ringan dari PNG dan lebih terbaca daripada JPEG keras. Periksa tepi alfa logo.",
-      "Batch PNG → ZIP di perangkat, tanpa daftar. Jika file hampir tidak berubah — ganti format keluaran, bukan penggeser PNG."
+      "Encoder PNG browser tidak melakukan heavy lossless seperti pngquant atau oxipng. Hasilnya tetap PNG, transparansi dipertahankan.",
+      "Ukuran lebih kecil didapat dari konverter PNG → WebP dan PNG → JPG. JPG membuat area transparan menjadi putih.",
+      "Batch PNG → ZIP di perangkat, tanpa daftar. Jika file hampir tidak berubah, turunkan sisi maks. atau buka konverter format."
     ],
     "faq": [
       {
         "q": "Mengapa PNG hampir tidak mengecil?",
-        "a": "PNG tanpa kehilangan punya batas. Ganti format keluaran ke WebP atau JPG."
+        "a": "PNG tanpa kehilangan punya batas. Untuk file lebih kecil, pakai PNG → WebP atau PNG → JPG."
       },
       {
         "q": "Butuh transparansi dan ukuran kecil?",
-        "a": "Bidik WebP. JPG menghilangkan transparansi dengan isi terang."
+        "a": "Tetap PNG: kompresi menjaga alfa. WebP juga mendukung transparansi. JPG menggantinya dengan latar putih."
       },
       {
         "q": "Apakah ini pengganti TinyPNG?",

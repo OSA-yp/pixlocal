@@ -184,6 +184,7 @@
     "localOnlyDesktop": "ou clique para escolher arquivos. O processamento ocorre neste dispositivo — nada vai para servidor ou nuvem.",
     "quality": "Qualidade: {percent}%",
     "outputFormat": "Formato de saída",
+    "outputAsFile": "Igual ao arquivo",
     "maxSide": "Lado máx. (px), 0 = sem limite",
     "targetKb": "Meta de tamanho (KB), 0 = desligado",
     "recalc": "Recalcular com as novas configurações",

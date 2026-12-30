@@ -184,6 +184,7 @@
     "localOnlyDesktop": "或点击选择文件。在本设备上处理 — 不会发送到服务器或云端。",
     "quality": "质量：{percent}%",
     "outputFormat": "输出格式",
+    "outputAsFile": "与原文件相同",
     "maxSide": "最大边长（px），0 = 不限制",
     "targetKb": "目标大小（KB），0 = 关闭",
     "recalc": "用新设置重新计算",
